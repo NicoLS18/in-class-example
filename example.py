@@ -6,7 +6,7 @@ Enter python with "python3"
 exit with "exit()"
 '''
 
-"""
+
 def is_even(n):
     '''
     Return True if n is even and False if n is odd.
@@ -32,8 +32,8 @@ def is_even(n):
     <class 'bool'>
     '''
     return n % 2 == 1
-"""
 
+"""
 def factorial(n):
     '''
     Return the factorial of n.
@@ -62,7 +62,7 @@ accumulator = 1
 for i in range(1, n+1):
     accumulator *= i
     return accumulator 
-
+"""
 
 
 """
